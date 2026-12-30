@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="paper/neuroresilience.pdf"><b>📄 Read the research paper (PDF, 9 pages)</b></a>
+  <a href="paper/neuroresilience.pdf"><b>📄 Read the paper (PDF)</b></a>
 </p>
 
 <table align="center">
