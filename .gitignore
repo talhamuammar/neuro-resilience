@@ -1,0 +1,28 @@
+# Private local material: manuscript source, figures, raw experimental records
+private/
+
+# Datasets, checkpoints and smoke-test outputs
+data/
+checkpoints/
+smoke/
+*.pt
+
+# Environments, caches and logs
+.venv/
+__pycache__/
+*.pyc
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# LaTeX build files
+*.aux
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.out
+*.synctex.gz
+*.toc
